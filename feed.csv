@@ -1,0 +1,3 @@
+id,title,description,link,image_link,price,availability,condition,brand,product_type
+mc-test-001,Blue Test Mug,Test product for API integration testing. Not for sale.,https://ekta-madconnect.github.io/pinterest-test-shop/products/mc-test-001.html,https://dummyimage.com/1000x1000/0066cc/ffffff.png,10.00 USD,in stock,new,MadConnect Test,Mugs
+mc-test-002,Red Test Mug,Test product for API integration testing. Not for sale.,https://ekta-madconnect.github.io/pinterest-test-shop/products/mc-test-002.html,https://dummyimage.com/1000x1000/cc3300/ffffff.png,10.00 USD,in stock,new,MadConnect Test,Mugs
